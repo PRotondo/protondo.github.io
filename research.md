@@ -35,7 +35,7 @@ permalink: /research/
 <h3 id='articles'>Articles</h3>
 
 <ol reversed>
-<li> <em>Efficient sampling of the unlabeled structure of uniform random mappings and surjections</em> with <a href="http://www-igm.univ-mlv.fr/~carayol/">Arnaud Carayol</a>. Accepted in STACS 2027. Preprint<a href="https://arxiv.org/abs/2605.24068"> arXiv:2605.24068</a> </li>
+<li> <em>Efficient sampling of the unlabeled structure of uniform random mappings and surjections</em> with <a href="http://www-igm.univ-mlv.fr/~carayol/">Arnaud Carayol</a>. Accepted in <a href="https://events.gwdg.de/event/1460/page/471-accepted-papers">STACS 2027</a>. Preprint<a href="https://arxiv.org/abs/2605.24068"> arXiv:2605.24068</a> </li>
 <li> <a href="https://doi.org/10.1016/j.ipl.2026.106665">On the average complexity of Timsort with the minrun heuristic</a>, with Nathan Amani Collet, and <a href="http://www-igm.univ-mlv.fr/~nicaud/">Cyril
 Nicaud</a>. To appear in the Journal Information Processing Letters, January 2027. </li>
 <li> <a href="https://hal.science/hal-05211135">Heuristic universality detection
